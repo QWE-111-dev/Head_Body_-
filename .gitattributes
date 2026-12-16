@@ -1,0 +1,5 @@
+body-mic-ram/body-v1-swd.cfg text eol=lf
+body-mic-ram/run-sync.tcl text eol=crlf
+stream-body.tcl text eol=crlf
+*.elf binary
+*.bin binary
